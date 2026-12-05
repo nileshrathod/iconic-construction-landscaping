@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page Not Found – Iconic Construction and Landscaping</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, sans-serif;
+        background: #f8f8f6;
+        color: #141816;
+        display: flex;
+        min-height: 100vh;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+      }
+      @media (prefers-color-scheme: dark) {
+        body {
+          background: #0c0f0e;
+          color: #f3f4f1;
+        }
+        .card {
+          background: #141917;
+          border-color: #242c28;
+        }
+      }
+      .card {
+        max-width: 480px;
+        width: 100%;
+        padding: 32px;
+        border: 1px solid #e2e4dd;
+        border-radius: 12px;
+        background: #ffffff;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 24px;
+      }
+      p {
+        margin: 0 0 24px;
+        line-height: 1.6;
+        opacity: 0.85;
+      }
+      a {
+        display: inline-block;
+        padding: 10px 20px;
+        background: #1b4d3e;
+        color: #ffffff;
+        text-decoration: none;
+        border-radius: 8px;
+        font-weight: 600;
+      }
+    </style>
+    <script>
+      // Preserve path on GitHub Pages / custom domain by redirecting cleanly to the hash router home
+      (function () {
+        var path = window.location.pathname;
+        var base = path.indexOf('/pm-iconic-construction-landscaping') === 0
+          ? '/pm-iconic-construction-landscaping/'
+          : '/';
+        if (path !== base && path !== base + '404.html') {
+          var route = path.replace(base, '').replace(/^\//, '');
+          var target = base + '#/' + route;
+          window.location.replace(target);
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <main class="card">
+      <h1>Page Not Found</h1>
+      <p>The page you requested could not be located. Return to Iconic Construction and Landscaping in Regina, SK.</p>
+      <a href="./">Return to Home</a>
+    </main>
+  </body>
+</html>

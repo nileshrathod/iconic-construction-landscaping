@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Iconic Construction and Landscaping | Regina, SK</title>
+    <meta
+      name="description"
+      content="Custom landscaping, interlocking stone patios, retaining walls, and outdoor construction in Regina, Saskatchewan. Request a project quote today."
+    />
+    <link rel="canonical" href="https://iconic.krusone.com/" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Iconic Construction and Landscaping" />
+    <meta property="og:title" content="Iconic Construction and Landscaping | Regina, SK" />
+    <meta
+      property="og:description"
+      content="Custom landscaping, interlocking stone patios, retaining walls, and outdoor construction in Regina, Saskatchewan."
+    />
+    <meta property="og:url" content="https://iconic.krusone.com/" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Iconic Construction and Landscaping | Regina, SK" />
+    <meta
+      name="twitter:description"
+      content="Custom landscaping, interlocking stone patios, retaining walls, and outdoor construction in Regina, Saskatchewan."
+    />
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;600&family=Outfit:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Zero-flash Theme Initialization -->
+    <script>
+      (function () {
+        try {
+          var stored = window.localStorage.getItem('iconic_theme_preference');
+          var prefersDark =
+            window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = stored === 'dark' || (stored !== 'light' && prefersDark);
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {
+          // Storage unavailable: fallback safely to media query
+          if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+          }
+        }
+      })();
+    </script>
+
+    <!-- LocalBusiness Schema.org Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "HomeAndConstructionBusiness",
+        "name": "Iconic Construction and Landscaping",
+        "url": "https://iconic.krusone.com/",
+        "telephone": "+1-306-699-3111",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Trombley Street",
+          "addressLocality": "Regina",
+          "addressRegion": "SK",
+          "postalCode": "S4V 3Y5",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 50.4327522,
+          "longitude": -104.5142664
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Regina"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "08:00",
+            "closes": "21:30"
+          }
+        ],
+        "sameAs": [
+          "https://www.facebook.com/p/Iconic-construction-landscaping-61573291743001/"
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#F8F8F6] text-[#141816] dark:bg-[#0C0F0E] dark:text-[#F3F4F1] antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
